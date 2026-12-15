@@ -1,0 +1,270 @@
+---------------------------------------------------
+FASHIONFLOW — SYSTEM ACTIVITY LOG
+Created: 2026-07-20 19:28:13
+Format : [DateTime] | [User] | [Event] | [Description]
+---------------------------------------------------
+2026-07-21 20:41:41 |  | DB_CONNECT | Connected to: C:\School\IT\PAT 2026 Final\Database\FashionFlow.mdb
+2026-07-21 20:41:52 |  | DB_CONNECT | Connected to: C:\School\IT\PAT 2026 Final\Database\FashionFlow.mdb
+2026-07-21 20:42:23 |  | DB_CONNECT | Connected to: C:\School\IT\PAT 2026 Final\Database\FashionFlow.mdb
+2026-07-21 20:45:16 |  | DB_CONNECT | Connected to: C:\School\IT\PAT 2026 Final\Database\FashionFlow.mdb
+2026-07-21 20:46:36 | admin | LOGIN | User admin (Admin) logged in successfully
+2026-07-21 20:47:42 |  | DB_CONNECT | Connected to: C:\School\IT\PAT 2026 Final\Database\FashionFlow.mdb
+2026-07-21 20:48:02 | admin | LOGIN | User admin (Admin) logged in successfully
+2026-07-21 20:53:00 |  | DB_CONNECT | Connected to: C:\School\IT\PAT 2026 Final\Database\FashionFlow.mdb
+2026-07-21 20:53:13 | jsmith | LOGIN | User jsmith (QC Inspector) logged in successfully
+2026-07-21 20:53:20 |  | DB_CONNECT | Connected to: C:\School\IT\PAT 2026 Final\Database\FashionFlow.mdb
+2026-07-21 20:53:28 |  | LOGIN_FAIL | Failed login attempt for username: wrwer (Attempt 1 of 3)
+2026-07-21 20:59:16 |  | DB_CONNECT | Connected to: C:\School\IT\PAT 2026 Final\Database\FashionFlow.mdb
+2026-07-21 21:14:04 |  | DB_CONNECT | Connected to: C:\School\IT\PAT 2026 Final\Database\FashionFlow.mdb
+2026-07-21 21:15:07 |  | DB_CONNECT | Connected to: C:\School\IT\PAT 2026 Final\Database\FashionFlow.mdb
+2026-07-21 21:34:22 |  | DB_CONNECT | Connected to: C:\School\IT\PAT 2026 Final\Database\FashionFlow.mdb
+2026-07-21 21:34:29 |  | DB_CONNECT | Connected to: C:\School\IT\PAT 2026 Final\Database\FashionFlow.mdb
+2026-07-21 21:36:58 |  | DB_CONNECT | Connected to: C:\School\IT\PAT 2026 Final\Database\FashionFlow.mdb
+2026-07-21 21:48:33 |  | DB_CONNECT | Connected to: C:\School\IT\PAT 2026 Final\Database\FashionFlow.mdb
+2026-07-27 20:15:57 |  | DB_CONNECT | Connected to: C:\School\IT\PAT 2026 Final\Database\FashionFlow.mdb
+2026-07-27 20:16:07 | admin | LOGIN | User admin (Admin) logged in successfully
+2026-07-27 20:21:35 |  | DB_CONNECT | Connected to: C:\School\IT\PAT 2026 Final\Database\FashionFlow.mdb
+2026-07-27 20:21:49 | admin | LOGIN | User admin (Admin) logged in successfully
+2026-07-27 20:26:20 |  | DB_CONNECT | Connected to: C:\School\IT\PAT 2026 Final\Database\FashionFlow.mdb
+2026-07-27 20:26:29 | Admin | LOGIN | User Admin (Admin) logged in successfully
+2026-07-27 20:26:55 | Admin | DASHBPARD_OPEN | User Admin opened dashboard
+2026-07-27 20:30:28 |  | DB_CONNECT | Connected to: C:\School\IT\PAT 2026 Final\Database\FashionFlow.mdb
+2026-07-27 20:30:36 | Admin | LOGIN | User Admin (Admin) logged in successfully
+2026-07-27 20:33:24 |  | DB_CONNECT | Connected to: C:\School\IT\PAT 2026 Final\Database\FashionFlow.mdb
+2026-07-27 20:33:32 | Admin | LOGIN | User Admin (Admin) logged in successfully
+2026-07-27 20:36:25 |  | DB_CONNECT | Connected to: C:\School\IT\PAT 2026 Final\Database\FashionFlow.mdb
+2026-07-27 20:36:35 | Admin | LOGIN | User Admin (Admin) logged in successfully
+2026-07-27 20:36:42 | Admin | DASHBPARD_OPEN | User Admin opened dashboard
+2026-07-28 17:56:01 |  | DB_CONNECT | Connected to: C:\School\IT\PAT 2026 Final\Database\FashionFlow.mdb
+2026-07-28 17:56:11 |  | LOGIN_FAIL | Failed login attempt for username: Admin (Attempt 1 of 3)
+2026-07-28 17:56:28 | Admin | LOGIN | User Admin (Admin) logged in successfully
+2026-07-28 17:56:32 | Admin | DASHBPARD_OPEN | User Admin opened dashboard
+2026-07-28 17:58:44 |  | DB_CONNECT | Connected to: C:\School\IT\PAT 2026 Final\Database\FashionFlow.mdb
+2026-07-28 17:58:55 | Admin | LOGIN | User Admin (Admin) logged in successfully
+2026-07-28 17:58:58 | Admin | DASHBPARD_OPEN | User Admin opened dashboard
+2026-07-28 17:59:18 | Admin | LOGOUT | User Admin logged out
+2026-07-29 18:21:08 |  | DB_CONNECT | Connected to: C:\School\IT\PAT 2026 Final\Database\FashionFlow.mdb
+2026-07-29 18:21:16 | Admin | LOGIN | User Admin (Admin) logged in successfully
+2026-07-29 18:21:18 | Admin | DASHBPARD_OPEN | User Admin opened dashboard
+2026-07-29 20:09:29 |  | DB_CONNECT | Connected to: C:\School\IT\PAT 2026 Final\Database\FashionFlow.mdb
+2026-07-29 20:09:37 | Admin | LOGIN | User Admin (Admin) logged in successfully
+2026-07-29 20:09:39 | Admin | DASHBPARD_OPEN | User Admin opened dashboard
+2026-07-29 20:11:21 | Admin | LOGOUT | User Admin logged out
+2026-07-29 20:14:17 |  | DB_CONNECT | Connected to: C:\School\IT\PAT 2026 Final\Database\FashionFlow.mdb
+2026-07-29 20:14:26 | Admin | LOGIN | User Admin (Admin) logged in successfully
+2026-07-29 20:14:28 | Admin | DASHBPARD_OPEN | User Admin opened dashboard
+2026-07-29 20:15:07 | Admin | LOGOUT | User Admin logged out
+2026-07-29 20:30:26 |  | DB_CONNECT | Connected to: C:\School\IT\PAT 2026 Final\Database\FashionFlow.mdb
+2026-07-29 20:30:32 | Admin | LOGIN | User Admin (Admin) logged in successfully
+2026-07-29 20:30:34 | Admin | DASHBPARD_OPEN | User Admin opened dashboard
+2026-07-29 20:32:24 |  | DB_CONNECT | Connected to: C:\School\IT\PAT 2026 Final\Database\FashionFlow.mdb
+2026-07-29 20:32:31 | Admin | LOGIN | User Admin (Admin) logged in successfully
+2026-07-29 20:32:33 | Admin | DASHBPARD_OPEN | User Admin opened dashboard
+2026-07-29 20:32:59 | Admin | LOGOUT | User Admin logged out
+2026-07-29 20:43:20 |  | DB_CONNECT | Connected to: C:\School\IT\PAT 2026 Final\Database\FashionFlow.mdb
+2026-07-29 20:43:28 | Admin | LOGIN | User Admin (Admin) logged in successfully
+2026-07-29 20:43:30 | Admin | DASHBPARD_OPEN | User Admin opened dashboard
+2026-07-30 17:26:37 |  | DB_CONNECT | Connected to: C:\School\IT\PAT 2026 Final\Database\FashionFlow.mdb
+2026-07-30 17:26:44 | Admin | LOGIN | User Admin (Admin) logged in successfully
+2026-07-30 17:26:46 | Admin | DASHBPARD_OPEN | User Admin opened dashboard
+2026-07-30 17:26:46 | Admin | LOGOUT | User Admin logged out
+2026-07-30 17:27:01 | Admin | LOGIN | User Admin (Admin) logged in successfully
+2026-07-30 17:27:03 | Admin | DASHBPARD_OPEN | User Admin opened dashboard
+2026-07-30 17:34:32 |  | DB_CONNECT | Connected to: C:\School\IT\PAT 2026 Final\Database\FashionFlow.mdb
+2026-07-30 17:34:39 | Admin | LOGIN | User Admin (Admin) logged in successfully
+2026-07-30 17:34:43 | Admin | DASHBPARD_OPEN | User Admin opened dashboard
+2026-07-30 17:35:39 | Admin | LOGOUT | User Admin logged out
+2026-07-30 17:38:31 |  | DB_CONNECT | Connected to: C:\School\IT\PAT 2026 Final\Database\FashionFlow.mdb
+2026-07-30 17:38:41 | Admin | LOGIN | User Admin (Admin) logged in successfully
+2026-07-30 17:38:44 | Admin | DASHBPARD_OPEN | User Admin opened dashboard
+2026-07-30 17:47:50 |  | DB_CONNECT | Connected to: C:\School\IT\PAT 2026 Final\Database\FashionFlow.mdb
+2026-07-30 17:47:57 | Admin | LOGIN | User Admin (Admin) logged in successfully
+2026-07-30 17:47:59 | Admin | DASHBPARD_OPEN | User Admin opened dashboard
+2026-07-30 18:01:02 |  | DB_CONNECT | Connected to: C:\School\IT\PAT 2026 Final\Database\FashionFlow.mdb
+2026-07-30 18:01:09 | Admin | LOGIN | User Admin (Admin) logged in successfully
+2026-07-30 18:01:11 | Admin | DASHBPARD_OPEN | User Admin opened dashboard
+2026-07-30 18:03:52 |  | DB_CONNECT | Connected to: C:\School\IT\PAT 2026 Final\Database\FashionFlow.mdb
+2026-07-30 18:04:00 | Admin | LOGIN | User Admin (Admin) logged in successfully
+2026-07-30 18:04:02 | Admin | DASHBPARD_OPEN | User Admin opened dashboard
+2026-07-30 18:05:12 |  | DB_CONNECT | Connected to: C:\School\IT\PAT 2026 Final\Database\FashionFlow.mdb
+2026-07-30 18:05:19 | Admin | LOGIN | User Admin (Admin) logged in successfully
+2026-07-30 18:05:21 | Admin | DASHBPARD_OPEN | User Admin opened dashboard
+2026-07-30 18:05:41 | Admin | PRODUCT_ADD | New product added: TestMod | Wearable | Winter 2026 | R 0,00
+2026-08-14 13:13:17 |  | DB_CONNECT | Connected to: D:\New\PAT 2026 Final\Database\FashionFlow.mdb
+2026-08-14 13:13:25 |  | LOGIN_FAIL | Failed login attempt for username: Admin (Attempt 1 of 3)
+2026-08-14 13:13:30 | Admin | LOGIN | User Admin (Admin) logged in successfully
+2026-08-14 13:13:33 | Admin | DASHBPARD_OPEN | User Admin opened dashboard
+2026-08-14 13:18:17 |  | DB_CONNECT | Connected to: D:\New\PAT 2026 Final\Database\FashionFlow.mdb
+2026-08-14 13:18:25 | Admin | LOGIN | User Admin (Admin) logged in successfully
+2026-08-14 13:18:27 | Admin | DASHBPARD_OPEN | User Admin opened dashboard
+2026-08-14 13:23:44 |  | DB_CONNECT | Connected to: D:\New\PAT 2026 Final\Database\FashionFlow.mdb
+2026-08-14 13:23:53 | Admin | LOGIN | User Admin (Admin) logged in successfully
+2026-08-14 13:23:55 | Admin | DASHBPARD_OPEN | User Admin opened dashboard
+2026-08-14 13:25:26 |  | DB_CONNECT | Connected to: D:\New\PAT 2026 Final\Database\FashionFlow.mdb
+2026-08-14 13:25:33 | Admin | LOGIN | User Admin (Admin) logged in successfully
+2026-08-14 13:25:34 | Admin | DASHBPARD_OPEN | User Admin opened dashboard
+2026-08-14 20:17:43 |  | DB_CONNECT | Connected to: D:\New\PAT 2026 Final\Database\FashionFlow.mdb
+2026-08-14 20:17:50 | Admin | LOGIN | User Admin (Admin) logged in successfully
+2026-08-14 20:17:53 | Admin | DASHBPARD_OPEN | User Admin opened dashboard
+2026-08-14 20:20:33 |  | DB_CONNECT | Connected to: D:\New\PAT 2026 Final\Database\FashionFlow.mdb
+2026-08-14 20:20:51 | Admin | LOGIN | User Admin (Admin) logged in successfully
+2026-08-14 20:20:52 | Admin | DASHBPARD_OPEN | User Admin opened dashboard
+2026-08-15 12:27:37 |  | DB_CONNECT | Connected to: D:\New\PAT 2026 Final\Database\FashionFlow.mdb
+2026-08-15 12:28:02 | Admin | LOGIN | User Admin (Admin) logged in successfully
+2026-08-15 12:28:07 | Admin | DASHBPARD_OPEN | User Admin opened dashboard
+2026-08-15 12:41:18 |  | DB_CONNECT | Connected to: D:\New\PAT 2026 Final\Database\FashionFlow.mdb
+2026-08-15 12:42:37 | Admin | LOGIN | User Admin (Admin) logged in successfully
+2026-08-15 12:42:40 | Admin | DASHBPARD_OPEN | User Admin opened dashboard
+2026-08-15 12:54:39 |  | DB_CONNECT | Connected to: D:\New\PAT 2026 Final\Database\FashionFlow.mdb
+2026-08-15 12:54:48 | Admin | LOGIN | User Admin (Admin) logged in successfully
+2026-08-15 12:54:50 | Admin | DASHBPARD_OPEN | User Admin opened dashboard
+2026-08-15 18:06:35 |  | DB_CONNECT | Connected to: D:\New\PAT 2026 Final\Database\FashionFlow.mdb
+2026-08-15 18:06:49 | Admin | LOGIN | User Admin (Admin) logged in successfully
+2026-08-15 18:06:51 | Admin | DASHBPARD_OPEN | User Admin opened dashboard
+2026-08-15 18:09:34 |  | DB_CONNECT | Connected to: D:\New\PAT 2026 Final\Database\FashionFlow.mdb
+2026-08-15 18:09:56 | Admin | LOGIN | User Admin (Admin) logged in successfully
+2026-08-15 18:09:59 | Admin | DASHBPARD_OPEN | User Admin opened dashboard
+2026-08-15 18:13:31 | Admin | REPORT_EXPORT | Pricing report exported to: D:\New\PAT 2026 Final\Program\Text Files\Reports\pricing_report_20260815.txt by Admin
+2026-08-15 18:14:21 | Admin | REPORT_GEN | Report generated by Admin for range 01/01/2026 to 15/08/2026
+2026-08-15 18:15:31 | Admin | REPORT_EXPORT | Report exported to: D:\New\PAT 2026 Final\Program\Text Files\Reports\report_20260815_181530.txt by Admin
+2026-08-15 18:15:39 | Admin | LOGOUT | User Admin logged out
+2026-08-15 19:12:17 |  | DB_CONNECT | Connected to: D:\New\PAT 2026 Final\Database\FashionFlow.mdb
+2026-08-15 19:13:14 | Admin | LOGIN | User Admin (Admin) logged in successfully
+2026-08-15 19:13:16 | Admin | DASHBPARD_OPEN | User Admin opened dashboard
+2026-08-15 19:14:31 | Admin | PRODUCT_EDIT | ProductID=27 | Updated: Afro Print Headwrap | Wearable | Winter 2026 | R 0,00
+2026-08-15 19:15:08 | Admin | ORDER_ADVANCE | OrderID=11 advanced from Pending to In Production by Admin
+2026-08-15 19:15:23 | Admin | ORDER_ADVANCE | OrderID=26 advanced from Pending to In Production by Admin
+2026-08-15 19:15:33 | Admin | LOGOUT | User Admin logged out
+2026-08-15 19:19:03 |  | DB_CONNECT | Connected to: D:\New\PAT 2026 Final\Database\FashionFlow.mdb
+2026-08-15 19:19:11 | Admin | LOGIN | User Admin (Admin) logged in successfully
+2026-08-15 19:19:12 | Admin | DASHBPARD_OPEN | User Admin opened dashboard
+2026-08-15 19:23:26 | Admin | REPORT_GEN | Report generated by Admin for range 01/01/2026 to 15/08/2026
+2026-08-15 19:23:42 | Admin | REPORT_GEN | Report generated by Admin for range 01/01/2026 to 15/08/2026
+2026-08-15 19:24:59 | Admin | LOGOUT | User Admin logged out
+2026-08-15 19:51:00 |  | DB_CONNECT | Connected to: D:\New\PAT 2026 Final\Database\FashionFlow.mdb
+2026-08-15 20:53:21 | Admin | LOGIN | User Admin (Admin) logged in successfully
+2026-08-15 20:53:25 | Admin | DASHBPARD_OPEN | User Admin opened dashboard
+2026-08-15 20:56:12 | Admin | REPORT_GEN | Report generated by Admin for range 01/01/2026 to 15/08/2026
+2026-08-15 20:58:42 | Admin | LOGOUT | User Admin logged out
+2026-08-15 21:00:03 |  | DB_CONNECT | Connected to: D:\New\PAT 2026 Final\Database\FashionFlow.mdb
+2026-08-15 21:01:17 |  | DB_CONNECT | Connected to: D:\New\PAT 2026 Final\Database\FashionFlow.mdb
+2026-08-15 21:15:30 |  | DB_CONNECT | Connected to: D:\New\PAT 2026 Final\Database\FashionFlow.mdb
+2026-08-15 21:15:38 | Admin | LOGIN | User Admin (Admin) logged in successfully
+2026-08-15 21:15:42 | Admin | DASHBPARD_OPEN | User Admin opened dashboard
+2026-08-15 21:16:03 | Admin | ORDER_ADVANCE | OrderID=17 advanced from QC Hold to Complete by Admin
+2026-08-15 21:16:18 | Admin | LOGOUT | User Admin logged out
+2026-08-16 09:19:27 |  | DB_CONNECT | Connected to: D:\New\PAT 2026 Final\Database\FashionFlow.mdb
+2026-08-16 09:23:51 |  | LOGIN_FAIL | Failed login attempt for username: Admin (Attempt 1 of 3)
+2026-08-16 09:23:56 | Admin | LOGIN | User Admin (Admin) logged in successfully
+2026-08-16 09:23:59 | Admin | DASHBPARD_OPEN | User Admin opened dashboard
+2026-08-16 09:25:34 | Admin | REPORT_EXPORT | Pricing report exported to: D:\New\PAT 2026 Final\Program\Text Files\Reports\pricing_report_20260816.txt by Admin
+2026-08-16 09:27:41 | Admin | LOGOUT | User Admin logged out
+2026-08-16 09:36:38 |  | DB_CONNECT | Connected to: D:\New\PAT 2026 Final\Database\FashionFlow.mdb
+2026-08-16 09:36:49 | Admin | LOGIN | User Admin (Admin) logged in successfully
+2026-08-16 09:36:52 | Admin | DASHBPARD_OPEN | User Admin opened dashboard
+2026-08-16 09:37:16 | Admin | REPORT_GEN | Report generated by Admin
+2026-08-16 09:38:27 | Admin | LOGOUT | User Admin logged out
+2026-08-16 09:47:19 |  | DB_CONNECT | Connected to: D:\New\PAT 2026 Final\Database\FashionFlow.mdb
+2026-08-16 09:47:26 | Admin | LOGIN | User Admin (Admin) logged in successfully
+2026-08-16 09:47:28 | Admin | DASHBPARD_OPEN | User Admin opened dashboard
+2026-08-16 09:47:34 | Admin | REPORT_GEN | Report generated by Admin
+2026-08-16 09:50:01 | Admin | LOGOUT | User Admin logged out
+2026-08-16 09:59:32 |  | DB_CONNECT | Connected to: D:\New\PAT 2026 Final\Database\FashionFlow.mdb
+2026-08-16 10:00:02 | Admin | LOGIN | User Admin (Admin) logged in successfully
+2026-08-16 10:00:04 | Admin | DASHBPARD_OPEN | User Admin opened dashboard
+2026-08-16 10:00:22 | Admin | REPORT_GEN | Report generated by Admin
+2026-08-16 10:00:32 | Admin | LOGOUT | User Admin logged out
+2026-08-16 10:02:25 |  | DB_CONNECT | Connected to: D:\New\PAT 2026 Final\Database\FashionFlow.mdb
+2026-08-16 13:07:09 |  | DB_CONNECT | Connected to: D:\New\PAT 2026 Final\Database\FashionFlow.mdb
+2026-08-16 13:07:47 | Admin | LOGIN | User Admin (Admin) logged in successfully
+2026-08-16 13:07:50 | Admin | DASHBPARD_OPEN | User Admin opened dashboard
+2026-08-16 13:12:07 | Admin | REPORT_GEN | Report generated by Admin
+2026-08-16 13:12:46 | Admin | LOGOUT | User Admin logged out
+2026-08-16 13:30:33 |  | DB_CONNECT | Connected to: D:\New\PAT 2026 Final\Database\FashionFlow.mdb
+2026-08-16 13:30:40 | Admin | LOGIN | User Admin (Admin) logged in successfully
+2026-08-16 13:30:42 | Admin | DASHBPARD_OPEN | User Admin opened dashboard
+2026-08-16 13:42:48 |  | DB_CONNECT | Connected to: D:\New\PAT 2026 Final\Database\FashionFlow.mdb
+2026-08-16 13:43:07 | Admin | LOGIN | User Admin (Admin) logged in successfully
+2026-08-16 13:43:09 | Admin | DASHBPARD_OPEN | User Admin opened dashboard
+2026-08-16 13:44:55 | Admin | LOGOUT | User Admin logged out
+2026-08-16 13:58:05 |  | DB_CONNECT | Connected to: D:\New\PAT 2026 Final\Database\FashionFlow.mdb
+2026-08-16 13:58:37 | Admin | LOGIN | User Admin (Admin) logged in successfully
+2026-08-16 13:58:40 | Admin | DASHBPARD_OPEN | User Admin opened dashboard
+2026-08-16 13:59:18 | Admin | LOGOUT | User Admin logged out
+2026-08-16 14:00:29 |  | DB_CONNECT | Connected to: D:\New\PAT 2026 Final\Database\FashionFlow.mdb
+2026-08-16 14:01:20 | Admin | LOGIN | User Admin (Admin) logged in successfully
+2026-08-16 14:01:22 | Admin | DASHBPARD_OPEN | User Admin opened dashboard
+2026-08-16 14:02:57 | Admin | LOGOUT | User Admin logged out
+2026-08-16 14:13:13 |  | DB_CONNECT | Connected to: D:\New\PAT 2026 Final\Database\FashionFlow.mdb
+2026-08-16 14:13:22 | Admin | LOGIN | User Admin (Admin) logged in successfully
+2026-08-16 14:13:24 | Admin | DASHBPARD_OPEN | User Admin opened dashboard
+2026-08-16 14:16:10 | Admin | LOGOUT | User Admin logged out
+2026-08-16 14:33:08 |  | DB_CONNECT | Connected to: D:\New\PAT 2026 Final\Database\FashionFlow.mdb
+2026-08-16 14:35:05 | Admin | LOGIN | User Admin (Admin) logged in successfully
+2026-08-16 14:35:07 | Admin | DASHBPARD_OPEN | User Admin opened dashboard
+2026-08-16 14:38:37 | Admin | LOGOUT | User Admin logged out
+2026-08-16 15:05:22 |  | DB_CONNECT | Connected to: D:\New\PAT 2026 Final\Database\FashionFlow.mdb
+2026-08-16 18:18:23 |  | DB_CONNECT | Connected to: D:\New\PAT 2026 Final\Database\FashionFlow.mdb
+2026-08-16 18:19:11 | Admin | LOGIN | User Admin (Admin) logged in successfully
+2026-08-16 18:19:13 | Admin | DASHBPARD_OPEN | User Admin opened dashboard
+2026-08-16 18:19:50 | Admin | REPORT_GEN | Report generated by Admin
+2026-08-16 18:20:02 | Admin | LOGOUT | User Admin logged out
+2026-08-16 18:28:05 |  | DB_CONNECT | Connected to: D:\New\PAT 2026 Final\Database\FashionFlow.mdb
+2026-08-16 18:28:15 | Admin | LOGIN | User Admin (Admin) logged in successfully
+2026-08-16 18:28:17 | Admin | DASHBPARD_OPEN | User Admin opened dashboard
+2026-08-16 18:34:21 |  | DB_CONNECT | Connected to: D:\New\PAT 2026 Final\Database\FashionFlow.mdb
+2026-08-16 18:34:43 | Admin | LOGIN | User Admin (Admin) logged in successfully
+2026-08-16 18:34:46 | Admin | DASHBPARD_OPEN | User Admin opened dashboard
+2026-08-16 18:35:32 | Admin | LOGOUT | User Admin logged out
+2026-08-16 18:37:09 |  | DB_CONNECT | Connected to: D:\New\PAT 2026 Final\Database\FashionFlow.mdb
+2026-08-16 18:37:22 | Admin | LOGIN | User Admin (Admin) logged in successfully
+2026-08-16 18:37:24 | Admin | DASHBPARD_OPEN | User Admin opened dashboard
+2026-08-16 18:38:04 | Admin | LOGOUT | User Admin logged out
+2026-08-16 18:41:41 |  | DB_CONNECT | Connected to: D:\New\PAT 2026 Final\Database\FashionFlow.mdb
+2026-08-16 18:41:56 | Admin | LOGIN | User Admin (Admin) logged in successfully
+2026-08-16 18:41:58 | Admin | DASHBPARD_OPEN | User Admin opened dashboard
+2026-08-16 18:42:31 | Admin | PRODUCT_DEL | ProductID=42 (TestMod) deleted by Admin
+2026-08-16 18:42:54 | Admin | LOGOUT | User Admin logged out
+2026-08-16 20:24:43 |  | DB_CONNECT | Connected to: D:\New\PAT 2026 Final\Database\FashionFlow.mdb
+2026-08-16 22:28:38 |  | DB_CONNECT | Connected to: D:\New\PAT 2026 Final\Database\FashionFlow.mdb
+2026-08-16 22:28:46 | Admin | LOGIN | User Admin (Admin) logged in successfully
+2026-08-16 22:28:47 | Admin | DASHBPARD_OPEN | User Admin opened dashboard
+2026-08-16 22:30:08 | Admin | REPORT_GEN | Report generated by Admin
+2026-08-16 22:30:37 | Admin | REPORT_GEN | Report generated by Admin
+2026-08-16 22:30:52 | Admin | LOGOUT | User Admin logged out
+2026-08-17 06:25:05 |  | DB_CONNECT | Connected to: D:\New\PAT 2026 Final\Database\FashionFlow.mdb
+2026-08-17 06:39:32 |  | DB_CONNECT | Connected to: D:\New\PAT 2026 Final\Database\FashionFlow.mdb
+2026-08-17 06:40:05 |  | USER_REGISTERED | New registration: piet4075 (Production Manager) — Status: Pending
+2026-08-17 08:32:28 |  | DB_CONNECT | Connected to: D:\New\PAT 2026 Final\Database\FashionFlow.mdb
+2026-08-17 08:32:35 | Admin | LOGIN | User Admin (Admin) logged in successfully
+2026-08-17 08:32:36 | Admin | DASHBPARD_OPEN | User Admin opened dashboard
+2026-08-17 08:33:08 | Admin | REPORT_GEN | Report generated by Admin
+2026-08-17 08:33:29 | Admin | REPORT_EXPORT | Report exported to: D:\New\PAT 2026 Final\Program\Text Files\Reports\report_20260817_083329.txt by Admin
+2026-08-17 08:33:35 | Admin | LOGOUT | User Admin logged out
+2026-08-17 08:34:56 |  | DB_CONNECT | Connected to: D:\New\PAT 2026 Final\Database\FashionFlow.mdb
+2026-08-17 08:35:10 | Admin | LOGIN | User Admin (Admin) logged in successfully
+2026-08-17 08:35:10 | Admin | DASHBPARD_OPEN | User Admin opened dashboard
+2026-08-17 08:36:12 | Admin | REPORT_GEN | Report generated by Admin
+2026-08-17 08:36:59 | Admin | LOGOUT | User Admin logged out
+2026-08-19 19:14:37 |  | DB_CONNECT | Connected to: D:\New\PAT 2026 Final\Database\FashionFlow.mdb
+2026-08-19 19:14:45 | Admin | LOGIN | User Admin (Admin) logged in successfully
+2026-08-19 19:14:53 | Admin | DASHBPARD_OPEN | User Admin opened dashboard
+2026-08-19 19:16:29 | Admin | REPORT_GEN | Report generated by Admin
+2026-08-19 19:18:17 | Admin | LOGOUT | User Admin logged out
+2026-08-19 19:27:14 |  | DB_CONNECT | Connected to: D:\New\PAT 2026 Final\Database\FashionFlow.mdb
+2026-08-19 19:27:25 | Admin | LOGIN | User Admin (Admin) logged in successfully
+2026-08-19 19:27:26 | Admin | DASHBPARD_OPEN | User Admin opened dashboard
+2026-08-19 19:28:31 | Admin | REPORT_GEN | Report generated by Admin
+2026-08-19 19:28:57 | Admin | USER_APPROVED | Admin Admin approved user: newuser2 (Logistics Coordinator)
+2026-08-19 19:29:07 | Admin | LOGOUT | User Admin logged out
+2026-12-15 14:09:02 |  | DB_CONNECT | Connected to: D:\New\PAT 2026 Final\Database\FashionFlow.mdb
+2026-12-15 14:09:56 |  | DB_CONNECT | Connected to: D:\New\PAT 2026 Final\Database\FashionFlow.mdb
+2026-12-15 14:10:09 | Admin | LOGIN | User Admin (Admin) logged in successfully
+2026-12-15 14:10:13 | Admin | DASHBPARD_OPEN | User Admin opened dashboard
+2026-12-15 14:10:32 | Admin | REPORT_GEN | Report generated by Admin
+2026-12-15 14:16:38 |  | DB_CONNECT | Connected to: D:\New\PAT 2026 Final\Database\FashionFlow.mdb
+2026-12-15 14:16:48 | Admin | LOGIN | User Admin (Admin) logged in successfully
+2026-12-15 14:16:49 | Admin | DASHBPARD_OPEN | User Admin opened dashboard
+2026-12-15 14:17:17 | Admin | LOGOUT | User Admin logged out
+2026-12-15 14:17:23 | Admin | LOGIN | User Admin (Admin) logged in successfully
+2026-12-15 14:17:24 | Admin | DASHBPARD_OPEN | User Admin opened dashboard
