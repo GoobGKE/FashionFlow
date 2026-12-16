@@ -2,7 +2,7 @@
 
 A desktop application that manages production and the supply chain for a fashion business, from user accounts and quality control inspections to business charts and reports. Built in Delphi 12 with a Microsoft Access database as my Grade 12 IT practical assessment task (PAT) in 2026.
 
-!\[FashionFlow main screen](Screenshots/main-screen.png)
+![FashionFlow main screen](Screenshots/main-screen.png)
 
 ## Features
 
@@ -28,7 +28,7 @@ A desktop application that manages production and the supply chain for a fashion
 
 |Login|Dashboard|
 |-|-|
-|!\[Login](Screenshots/login.png)|!\[Dashboard](Screenshots/dashboard.png)|
+|![Login](Screenshots/login.png)|![Dashboard](Screenshots/dashboard.png)|
 
 ## Project structure
 
