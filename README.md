@@ -26,7 +26,7 @@ A desktop application that manages production and the supply chain for a fashion
 
 ## Screenshots
 
-|Login|Dashboard|
+|Login|Quality Control|
 |-|-|
 |![Login](Screenshots/login.png)|![Dashboard](Screenshots/dashboard.png)|
 
